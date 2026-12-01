@@ -12,7 +12,7 @@
    ]
   ],
   "k": 1,
-  "status": "확정",
+  "status": "은퇴",
   "since": "2026-10-21",
   "streak": 0
  },
@@ -191,9 +191,9 @@
   ],
   "k": 2,
   "id": "nasdaq_cand_2026-10-21",
-  "status": "후보",
-  "since": "2026-10-21",
-  "streak": 2
+  "status": "확정",
+  "since": "2026-12-01",
+  "streak": 3
  },
  {
   "asset": "oil",
@@ -208,9 +208,9 @@
   ],
   "k": 1,
   "id": "oil_cand_2026-10-21",
-  "status": "후보",
-  "since": "2026-10-21",
-  "streak": 2
+  "status": "확정",
+  "since": "2026-12-01",
+  "streak": 3
  },
  {
   "id": "ust2_sell_1",
