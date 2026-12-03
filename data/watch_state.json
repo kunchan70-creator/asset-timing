@@ -1,6 +1,6 @@
 {
- "asof": "2026.11.27",
- "made": "2026-12-03 02:47",
+ "asof": "2026.12.04",
+ "made": "2026-12-04 06:45",
  "assets": {
   "nasdaq": {
    "name": "나스닥",
@@ -9,7 +9,7 @@
    "nofg": false,
    "bear": 2,
    "turn": {
-    "claims": 20,
+    "claims": 16,
     "kr": 100,
     "warn": false
    }
@@ -21,7 +21,7 @@
    "nofg": false,
    "bear": 2,
    "turn": {
-    "claims": 20,
+    "claims": 16,
     "kr": 100,
     "warn": false
    }
@@ -33,7 +33,7 @@
    "nofg": false,
    "bear": null,
    "turn": {
-    "claims": 20,
+    "claims": 16,
     "kr": 100,
     "warn": false
    }
@@ -45,7 +45,7 @@
    "nofg": true,
    "bear": null,
    "turn": {
-    "claims": 20,
+    "claims": 16,
     "kr": 100,
     "warn": true
    }
@@ -61,7 +61,7 @@
  },
  "fx": {
   "now": "보통",
-  "fx": 1325,
+  "fx": 1318,
   "regime": "hi",
   "gap": 0.87
  }
