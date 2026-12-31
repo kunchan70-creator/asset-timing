@@ -1,41 +1,41 @@
 {
  "asof": "2026.12.25",
- "made": "2026-12-30 12:01",
+ "made": "2026-12-31 12:00",
  "assets": {
   "nasdaq": {
    "name": "나스닥",
-   "now": "관망",
-   "blocked": true,
+   "now": "보통",
+   "blocked": false,
    "nofg": false,
    "bear": 2,
    "turn": {
     "claims": 16,
     "kr": 100,
-    "warn": true
+    "warn": false
    }
   },
   "spx": {
    "name": "S&P500",
-   "now": "관망",
-   "blocked": true,
+   "now": "보통",
+   "blocked": false,
    "nofg": false,
    "bear": 2,
    "turn": {
     "claims": 16,
     "kr": 100,
-    "warn": true
+    "warn": false
    }
   },
   "dji": {
    "name": "다우",
-   "now": "관망",
-   "blocked": true,
+   "now": "보통",
+   "blocked": false,
    "nofg": false,
    "bear": null,
    "turn": {
     "claims": 16,
     "kr": 100,
-    "warn": true
+    "warn": false
    }
   },
   "kospi": {
@@ -61,7 +61,7 @@
  },
  "fx": {
   "now": "보통",
-  "fx": 1336,
+  "fx": 1331,
   "regime": "hi",
   "gap": 0.75
  }
